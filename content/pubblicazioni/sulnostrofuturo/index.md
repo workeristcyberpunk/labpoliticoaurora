@@ -19,4 +19,4 @@ Abbiamo ad esempio il disgustoso e osceno commento della Prof.ssa Laura Gaffuri 
 
 Insomma, cari Prof., noi vi vogliamo al nostro fianco nella lotta che ci aspetta! Ma per questi  soggetti sopracitati che si permettono, con il culo al caldo, di spiegarci come cambiare un presente che loro stessi hanno contribuito a plasmare, vale il commento di una studentessa francese:
 
-> «Mi dispiace, ma non è che solo perché voi accettate di essere bastonati come cani, di essere pagati una miseria, di non potervi permettere una spesa decente ogni mese, allora tutti debbano subire le stesse cose solo perché voi non avete avuto le palle di aprire bocca»
+> «Mi dispiace, ma non è che solo perché voi accettate di essere bastonati come cani, di essere pagati una miseria, di non potervi permettere una spesa decente ogni mese, allora tutti debbano subire le stesse cose solo perché voi non avete avuto il coraggio di aprire bocca»
